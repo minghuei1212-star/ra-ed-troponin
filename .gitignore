@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.csv.gz
+*.sqlite*
+*.duckdb*
+*.parquet
+*.zip
+*.log
+private/
+notes/
+results/
